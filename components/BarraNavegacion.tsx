@@ -1,9 +1,10 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { ChevronDown, KanbanSquare, LogOut, Menu, UserRound, X } from "lucide-react";
+import { ChevronDown, LogOut, Menu, UserRound, X } from "lucide-react";
 import { cerrarSesion } from "@/app/acciones/auth";
 import { Avatar } from "./ui/Avatar";
 import { NOMBRE_ROL } from "@/lib/formato";
@@ -46,9 +47,7 @@ export function BarraNavegacion({ usuario }: { usuario: Usuario }) {
       <div className="mx-auto flex h-16 max-w-7xl items-center gap-6 px-4 sm:px-6">
         {/* Logo */}
         <Link href="/panel" className="flex shrink-0 items-center gap-2">
-          <span className="flex size-8 items-center justify-center rounded-lg bg-indigo-600 text-white">
-            <KanbanSquare className="size-4.5" aria-hidden />
-          </span>
+          <Image src="/icon.svg" width={32} height={32} alt="" unoptimized />
           <span className="font-semibold tracking-tight">Project Desk</span>
         </Link>
 

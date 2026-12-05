@@ -26,5 +26,5 @@ export function proxy(request: NextRequest) {
 
 export const config = {
   // Todas las rutas excepto archivos internos de Next, imágenes y la ruta /salir
-  matcher: ["/((?!_next/static|_next/image|favicon.ico|salir).*)"],
+  matcher: ["/((?!_next/static|_next/image|icon\\.svg$|salir).*)"],
 };
