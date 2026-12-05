@@ -11,8 +11,8 @@ export default function LayoutPublico({ children }: { children: ReactNode }) {
         </span>
         <span className="text-lg font-semibold tracking-tight">Project Desk</span>
       </div>
-      <div className="w-full max-w-sm rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">{children}</div>
-      <p className="mt-6 text-xs text-slate-400">Gestión de tareas y proyectos en equipo</p>
+      <div className="w-full max-w-sm rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">{children}</div>
+      <p className="mt-6 text-xs text-slate-600">Gestión de tareas y proyectos en equipo</p>
     </main>
   );
 }

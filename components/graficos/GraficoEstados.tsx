@@ -15,7 +15,7 @@ export function GraficoEstados({ datos }: { datos: { estado: EstadoTarea; total:
         <ResponsiveContainer width="100%" height="100%">
           <PieChart>
             <Pie data={total ? filas : [{ nombre: "Sin tareas", total: 1 }]} dataKey="total" nameKey="nombre" innerRadius="70%" outerRadius="100%" strokeWidth={2} isAnimationActive={false}>
-              {total ? filas.map((fila) => <Cell key={fila.estado} fill={COLOR_GRAFICO_ESTADO[fila.estado]} />) : <Cell fill="#e2e8f0" />}
+              {total ? filas.map((fila) => <Cell key={fila.estado} fill={COLOR_GRAFICO_ESTADO[fila.estado]} />) : <Cell fill="var(--color-slate-200)" />}
             </Pie>
             {total > 0 && <Tooltip formatter={(valor) => [`${valor} tareas`, ""]} separator="" />}
           </PieChart>

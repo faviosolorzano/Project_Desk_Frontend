@@ -17,7 +17,7 @@ import type { Actividad, TipoActividad } from "@/lib/tipos";
 const ESTILO_ACTIVIDAD: Record<TipoActividad, { icono: LucideIcon; color: string }> = {
   proyecto_creado: { icono: FolderPlus, color: "bg-indigo-50 text-indigo-600" },
   proyecto_editado: { icono: Pencil, color: "bg-slate-100 text-slate-500" },
-  miembro_agregado: { icono: UserPlus, color: "bg-violet-50 text-violet-600" },
+  miembro_agregado: { icono: UserPlus, color: "bg-orange-50 text-orange-600" },
   miembro_quitado: { icono: UserMinus, color: "bg-slate-100 text-slate-500" },
   tarea_creada: { icono: Plus, color: "bg-slate-100 text-slate-600" },
   tarea_editada: { icono: Pencil, color: "bg-slate-100 text-slate-500" },

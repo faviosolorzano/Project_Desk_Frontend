@@ -5,7 +5,66 @@
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
 
-/* Paleta: fondo gris muy claro, superficies blancas y un solo color de acento (índigo) */
+/* Slate para el entorno de trabajo e Indigo para las acciones principales. */
+@theme static {
+  --color-slate-50: #f3f8fe;
+  --color-slate-100: #e7ebf4;
+  --color-slate-200: #d1d7e1;
+  --color-slate-300: #b9bfc8;
+  --color-slate-400: #9da2a8;
+  --color-slate-500: #6b7076;
+  --color-slate-600: #4f5259;
+  --color-slate-700: #373a41;
+  --color-slate-800: #2a2e35;
+  --color-slate-900: #21242b;
+
+  --color-indigo-50: #f2f5ff;
+  --color-indigo-100: #e4ebfe;
+  --color-indigo-200: #c9d7fe;
+  --color-indigo-300: #a4bbff;
+  --color-indigo-500: #526de0;
+  --color-indigo-600: #3b4fd2;
+  --color-indigo-700: #2c3cb0;
+
+  --color-sky-50: #f0f7fd;
+  --color-sky-100: #dbeefd;
+  --color-sky-200: #b5ddff;
+  --color-sky-500: #4c93c9;
+  --color-sky-600: #276593;
+  --color-sky-700: #1e5880;
+
+  --color-emerald-50: #eef7eb;
+  --color-emerald-100: #def1db;
+  --color-emerald-200: #cbdfc6;
+  --color-emerald-400: #90aa8d;
+  --color-emerald-500: #6f8a6b;
+  --color-emerald-600: #466143;
+  --color-emerald-700: #354f32;
+
+  --color-amber-50: #fff5e9;
+  --color-amber-100: #ffe7c8;
+  --color-amber-200: #f6d399;
+  --color-amber-500: #e0a23b;
+  --color-amber-600: #8f6103;
+  --color-amber-700: #775003;
+  --color-amber-800: #4f3400;
+
+  --color-rose-50: #fef4f3;
+  --color-rose-100: #ffe4e1;
+  --color-rose-200: #ffc8c3;
+  --color-rose-400: #f17870;
+  --color-rose-500: #c13b3a;
+  --color-rose-600: #aa3034;
+  --color-rose-700: #882028;
+
+  --color-orange-50: #fff4f2;
+  --color-orange-100: #ffe4dd;
+  --color-orange-200: #fdc9bc;
+  --color-orange-600: #a33924;
+  --color-orange-700: #8d2e1a;
+}
+
+
 :root {
   color-scheme: light;
 }
@@ -18,7 +77,7 @@ body {
 @layer components {
   .control {
     @apply block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900
-      shadow-xs transition placeholder:text-slate-400
+      shadow-xs transition placeholder:text-slate-500
       focus:border-indigo-500 focus:outline-none focus:ring-3 focus:ring-indigo-500/15
       disabled:cursor-not-allowed disabled:bg-slate-100;
   }

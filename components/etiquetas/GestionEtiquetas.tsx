@@ -12,7 +12,7 @@ import { useFormularioAccion } from "@/components/ui/useFormularioAccion";
 import type { Etiqueta } from "@/lib/tipos";
 
 // Colores sugeridos para que las etiquetas se distingan bien entre sí
-const COLORES = ["#2563eb", "#16a34a", "#dc2626", "#9333ea", "#ea580c", "#0891b2", "#db2777", "#64748b"];
+const COLORES = ["#3b4fd2", "#4c93c9", "#e2664c", "#e0a23b", "#6f8a6b", "#c13b3a", "#6b7076", "#1f1e1c"];
 
 // RF-30: lista de etiquetas con crear, editar y eliminar
 export function GestionEtiquetas({ etiquetas }: { etiquetas: Etiqueta[] }) {
