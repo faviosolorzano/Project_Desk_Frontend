@@ -60,7 +60,7 @@ export function BarraNavegacion({ usuario }: { usuario: Usuario }) {
               href={enlace.href}
               aria-current={estaActivo(enlace.href) ? "page" : undefined}
               className={`rounded-lg px-3 py-2 text-sm font-medium transition ${
-                estaActivo(enlace.href) ? "bg-indigo-50 text-indigo-700" : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
+                estaActivo(enlace.href) ? "bg-indigo-600 text-white" : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
               }`}
             >
               {enlace.texto}
@@ -131,7 +131,7 @@ export function BarraNavegacion({ usuario }: { usuario: Usuario }) {
               href={enlace.href}
               onClick={() => setMenuMovilAbierto(false)}
               className={`block rounded-lg px-3 py-2.5 text-sm font-medium ${
-                estaActivo(enlace.href) ? "bg-indigo-50 text-indigo-700" : "text-slate-700 hover:bg-slate-100"
+                estaActivo(enlace.href) ? "bg-indigo-600 text-white" : "text-slate-700 hover:bg-slate-100"
               }`}
             >
               {enlace.texto}

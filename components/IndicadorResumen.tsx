@@ -2,9 +2,9 @@ import type { LucideIcon } from "lucide-react";
 
 const TONOS = {
   neutro: "bg-slate-100 text-slate-600",
-  indigo: "bg-indigo-50 text-indigo-600",
-  verde: "bg-emerald-50 text-emerald-600",
-  rojo: "bg-rose-50 text-rose-600",
+  indigo: "bg-indigo-600 text-white",
+  verde: "bg-emerald-600 text-white",
+  rojo: "bg-rose-600 text-white",
 };
 
 // Tarjeta de un número clave (KPI): ícono, nombre, valor y una línea de contexto

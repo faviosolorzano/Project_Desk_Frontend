@@ -2,7 +2,7 @@
 // también en enlaces <Link> que se ven como botón dentro de páginas del servidor.
 
 const ESTILOS = {
-  primario: "bg-indigo-600 text-white shadow-xs hover:bg-indigo-700 focus-visible:outline-indigo-600",
+  primario: "bg-indigo-600 text-white shadow-sm shadow-indigo-700/25 hover:bg-indigo-700 active:shadow-none focus-visible:outline-indigo-600",
   secundario: "bg-white text-slate-700 ring-1 ring-slate-300 shadow-xs hover:bg-slate-50 focus-visible:outline-slate-400",
   peligro: "bg-rose-600 text-white shadow-xs hover:bg-rose-700 focus-visible:outline-rose-600",
   fantasma: "text-slate-600 hover:bg-slate-100 hover:text-slate-900 focus-visible:outline-slate-400",
